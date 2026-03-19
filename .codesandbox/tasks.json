@@ -1,0 +1,111 @@
+{
+  // These tasks will run in order when initializing your CodeSandbox project.
+  "setupTasks": [
+    {
+      "name": "Installing Dependencies",
+      "command": "yarn install"
+    }
+  ],
+
+  // These tasks can be run from CodeSandbox. Running one will open a log in the app.
+  "tasks": {
+    "dev": {
+      "name": "dev",
+      "command": "yarn dev",
+      "runAtStart": true,
+      "preview": {
+        "port": 3000
+      }
+    },
+    "build": {
+      "name": "build",
+      "command": "yarn build",
+      "runAtStart": false
+    },
+    "preview": {
+      "name": "preview",
+      "command": "yarn preview",
+      "runAtStart": false
+    },
+    "lint:eslint": {
+      "name": "lint:eslint",
+      "command": "yarn lint:eslint",
+      "runAtStart": false
+    },
+    "lint:eslint:fix": {
+      "name": "lint:eslint:fix",
+      "command": "yarn lint:eslint:fix",
+      "runAtStart": false
+    },
+    "lint:prettier": {
+      "name": "lint:prettier",
+      "command": "yarn lint:prettier",
+      "runAtStart": false
+    },
+    "lint:prettier:fix": {
+      "name": "lint:prettier:fix",
+      "command": "yarn lint:prettier:fix",
+      "runAtStart": false
+    },
+    "lint:stylelint": {
+      "name": "lint:stylelint",
+      "command": "yarn lint:stylelint",
+      "runAtStart": false
+    },
+    "lint:stylelint:fix": {
+      "name": "lint:stylelint:fix",
+      "command": "yarn lint:stylelint:fix",
+      "runAtStart": false
+    },
+    "lint": {
+      "name": "lint",
+      "command": "yarn lint",
+      "runAtStart": false
+    },
+    "test": {
+      "name": "test",
+      "command": "yarn test",
+      "runAtStart": false
+    },
+    "snyk-protect": {
+      "name": "snyk-protect",
+      "command": "yarn snyk-protect",
+      "runAtStart": false
+    },
+    "test:unit": {
+      "name": "test:unit",
+      "command": "yarn test:unit",
+      "runAtStart": false
+    },
+    "test:watch": {
+      "name": "test:watch",
+      "command": "yarn test:watch",
+      "runAtStart": false
+    },
+    "test:cov": {
+      "name": "test:cov",
+      "command": "yarn test:cov",
+      "runAtStart": false
+    },
+    "test:e2e": {
+      "name": "test:e2e",
+      "command": "yarn test:e2e",
+      "runAtStart": false
+    },
+    "test:e2e:ci": {
+      "name": "test:e2e:ci",
+      "command": "yarn test:e2e:ci",
+      "runAtStart": false
+    },
+    "typecheck": {
+      "name": "typecheck",
+      "command": "yarn typecheck",
+      "runAtStart": false
+    },
+    "precommit": {
+      "name": "precommit",
+      "command": "yarn precommit",
+      "runAtStart": false
+    }
+  }
+}

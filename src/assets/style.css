@@ -1,0 +1,43 @@
+/* 1. Box sizing rules */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* 2. Remove default margins and prevent horizontal overflow */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden; /* Ostateczna linia obrony przed scrollem */
+  position: relative;
+}
+
+/* 3. Smooth scrolling (opcjonalnie) */
+html {
+  scroll-behavior: smooth;
+}
+
+/* 4. Resetowanie typowych elementów */
+body {
+  min-height: 100vh;
+  text-rendering: optimizeSpeed;
+  line-height: 1.5;
+}
+
+/* 5. Obrazki nie wychodzą poza kontener */
+img,
+picture {
+  max-width: 100%;
+  display: block;
+}
+
+/* 6. Dziedziczenie fontów dla inputów i przycisków */
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
